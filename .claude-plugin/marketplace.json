@@ -1,0 +1,22 @@
+{
+  "name": "batch-execution-stream-marketplace",
+  "owner": {
+    "name": "Joey Xue",
+    "email": "celestialdust@github.com"
+  },
+  "metadata": {
+    "description": "Workstream-batch execution skills for orchestrating parallel agent work",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "batch-execution-stream",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/celestialdust/Batch-Execution-Stream-Skills.git"
+      },
+      "description": "Orchestrate parallel subagent work across multiple service boundaries with workstream-batch execution model. Extends superpowers with batch/wave dependency modeling, dashboard tracking, and merge point coordination.",
+      "version": "0.1.0"
+    }
+  ]
+}
